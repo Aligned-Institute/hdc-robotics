@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hdc-robotics"
+version = "0.1.0"
+description = "Deterministic 10,000-bit Hyperdimensional Computing (HDC) reflex safety supervisor and NeuroAI robotics proof-of-concept."
+readme = "README.md"
+license = { file = "LICENSE" }
+requires-python = ">=3.10"
+authors = [
+  { name = "Aligned Sovereign Intelligence Institute" }
+]
+keywords = ["neuroai", "hyperdimensional-computing", "hdc", "robotics", "ros2", "deterministic-world-model", "safety"]
+dependencies = [
+  "numpy>=2.0.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+]
+
+[project.urls]
+Homepage = "https://aligned-institute.com"
+Repository = "https://github.com/Aligned-Institute/hdc-robotics"
+
+[tool.setuptools.packages.find]
+include = ["hdc_robotics*"]
